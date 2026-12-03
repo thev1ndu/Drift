@@ -1,0 +1,13 @@
+name: Test macOS Intel
+on:
+  push:
+    branches: [test/macos-intel]
+permissions:
+  contents: read
+  actions: write
+jobs:
+  package:
+    uses: ./.github/workflows/package.yml
+    with:
+      version: 0.0.0-test
+      platforms: macos
